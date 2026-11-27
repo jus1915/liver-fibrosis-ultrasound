@@ -3,7 +3,7 @@ import shutil
 import pandas as pd
 import numpy as np
 
-csv_dir = 'D:/seg&cls/윤창한 교수님 file.xlsx'
+csv_dir = 'data/labels.xlsx'  # 섬유화 단계 라벨 (일련번호, Fibrosis)
 label = pd.read_excel(csv_dir, engine='openpyxl')
 
 # print(label.groupby('Fibrosis').get_group(0)['일련번호'].values)
